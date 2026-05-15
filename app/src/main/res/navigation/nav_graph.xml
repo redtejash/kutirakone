@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.myapplication.ui.SplashFragment"
+        android:label="SplashFragment"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.myapplication.ui.HomeFragment"
+        android:label="Home Catalog"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_scrapDetailFragment"
+            app:destination="@id/scrapDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/browseMapFragment"
+        android:name="com.example.myapplication.ui.BrowseMapFragment"
+        android:label="Browse Map"
+        tools:layout="@layout/fragment_browse_map" />
+
+    <fragment
+        android:id="@+id/scrapUploadFragment"
+        android:name="com.example.myapplication.ui.ScrapUploadFragment"
+        android:label="Upload Scrap"
+        tools:layout="@layout/fragment_scrap_upload" />
+
+    <fragment
+        android:id="@+id/scrapDetailFragment"
+        android:name="com.example.myapplication.ui.ScrapDetailFragment"
+        android:label="Scrap Details"
+        tools:layout="@layout/fragment_scrap_detail">
+        <argument
+            android:name="scrapId"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

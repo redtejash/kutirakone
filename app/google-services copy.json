@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1047852615840",
+    "project_id": "kutirakonea",
+    "storage_bucket": "kutirakonea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1047852615840:android:99aef3c105e46da81aa1c5",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbggEV3m3954Vv0cl8wxt9-NivqG6ux_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

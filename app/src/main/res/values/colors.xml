@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#4CAF50</color>
+    <color name="primaryVariant">#388E3C</color>
+    <color name="accentColor">#FF9800</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#888888</color>
+    <color name="silk_color">#9C27B0</color>
+    <color name="cotton_color">#4CAF50</color>
+    <color name="wool_color">#FF9800</color>
+    <color name="pending_color">#FFEB3B</color>
+    <color name="accepted_color">#8BC34A</color>
+    <color name="declined_color">#F44336</color>
+</resources>
